@@ -128,7 +128,7 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 
 <section id="download"><p class="k">Get Seven Music</p><h2>Download</h2>
 <div class="glass dl rv"><div class="dl-top"><span class="sm-logo"><img data-l alt="Seven Music logo"></span>
-<div><span class="chip">Free · Windows 10 / 11 · Version 54</span><h3>Music for Windows, without the noise.</h3>
+<div><span class="chip">Free · Windows 10 / 11 · Version 58</span><h3>Music for Windows, without the noise.</h3>
 <p>The latest build of Seven Music, packed as a ZIP. No installer and no account needed to start listening.</p>
 <div class="dl-act"><a class="btn pri dlb" href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener"><img data-l alt="" width="38" height="38"><span><small>Download for Windows</small>Seven Music</span></a><span class="meta">ZIP · 64-bit · extract and run Seven.exe</span></div></div></div>
 <div class="steps"><div><i>1</i><b>Download</b><p>Press the button to get Seven-Music-Windows.zip.</p></div><div><i>2</i><b>Extract</b><p>Unzip it anywhere and keep Seven.exe next to WebView2Loader.dll.</p></div><div><i>3</i><b>Run</b><p>Open Seven.exe and start listening. Sign-in uses the WebView2 loader in the same folder.</p></div></div></div></section>
@@ -147,9 +147,28 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 <div class="glass card rv"><p>Seven Music is built by Muhamad Hasan Ramdani on top of BitChord PC, with the look and motion inspired by Mochy Music. Both are GPL-3.0, so Seven Music is open source under GPL-3.0 as well.</p>
 <div class="tags"><span>Rust</span><span>egui / eframe</span><span>rodio &amp; Symphonia</span><span>wgpu</span><span>tao &amp; wry</span><span>GitHub Actions builds</span></div></div></section>
 </main>
-<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 27 Nov 2026 · Version 54</p></footer>
+<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 30 Nov 2026 · Version 58</p></footer>
 <script>
-var S=[{id:'latest',t:'Performance, clock & diagnostics',r:'Versions 53–54',g:'perf',L:1,i:[
+var S=[{id:'latest',t:'Local playlists, onboarding & polish',r:'Version 58',g:'feat',L:1,i:[
+['v58','<b>Import from Spotify without signing in</b>: paste a playlist link and choose “Save in app”. The playlist lives in Library → Playlists, is pinned to the rail automatically, and can be imported to YouTube Music later.'],
+['v58','<b>First-run welcome</b> for new users: Welcome, Terms of Use and an optional music import, shown once on a fresh install.'],
+['v58','<b>Lyrics and Up next can stay open together</b>; their panels no longer spill text over the page while they slide in.'],
+['v58','Home carousel: the boxy line at the bottom edge during slide changes is gone, and covers now crossfade smoothly.'],
+['v58','The greeting on Home morphs into the pinned “Home” title as you scroll.'],
+['v58','<b>Match Windows volume</b> option in Settings → Playback (off by default) keeps the player and Windows volume in sync.'],
+['v58','The update dialog can be minimized to a small card, and the flashing terminal window on Restart to update is gone.'],
+['v58','Three-dot and right-click menus on cards are easier to hit and no longer open twice; Jump back in cards slide into place.'],
+['v58','Data now lives in a folder called “Seven Music”; old data is moved over automatically and sign-ins are kept.'],
+['v58','The “Verifying lyrics access” window no longer pops up, and a launch freeze that left Home grey was fixed. New toast style and a contact address in About.']]},
+{t:'Shortcuts, storage & updates',r:'Versions 55–57',g:'sys',i:[
+['v55','<b>Arrow keys</b> now skip and change volume without Ctrl, <b>P</b> opens the mini player, and pressing Q again closes Up next.'],
+['v55','<b>Ctrl+F</b> search now works from any page.'],
+['v55','New <b>Settings → Storage</b> shows how much space Seven uses and can clear cache and junk files.'],
+['v57','<b>In-app updates</b> with a progress bar (“12 MB of 40 MB”), a pulsing “Update available” note and a <b>version history</b> in Settings.'],
+['v57','<b>Drag to reorder</b> pinned playlists, albums, artists and songs on the rail.'],
+['v57','Press <b>?</b> or <b>/</b> for a keyboard-shortcuts card that follows your own bindings.'],
+['v57','Offline notice gets a <b>Retry</b> button, and Home refreshes by itself when the connection returns.']]},
+{t:'Performance, clock & diagnostics',r:'Versions 53–54',g:'perf',i:[
 ['v54','<b>Fix flicker</b> switch (off by default): the extra 1 px window that stops flicker made FPS drop, so smooth is now the default.'],
 ['v54','Seek bar jump bug fixed: after a tap the bar no longer leaps ahead by ~44 s.'],
 ['v54','<b>Clock mode</b> is back in a simple form (big clock, date, battery, title and artist on the left, lyrics on the right) with OLED burn-in shifting and a C shortcut.'],
@@ -203,8 +222,12 @@ var H=[['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 3.2-2M15 9.2a10 10 0 0 1 4 3.7M12 20h.01"/></svg>','Offline aware','Switches to downloads when the connection drops and tells you when it returns.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>','Light & dark','Both modes work, with a soft grey light theme and a fade between them.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>','Sleep timer','Minutes or end of song, with a live countdown ring.'],
-['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>','Tuning options','Frame rate limit, performance toggles, fix flicker and diagnostic logs.']];
-var st=[['54','Latest version'],['2.1.0','Current version'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
+['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>','Tuning options','Frame rate limit, performance toggles, fix flicker and diagnostic logs.'],
+['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12M7 10l5 5 5-5M5 20h14\"/></svg>','In-app updates','Check for updates in Settings, read What’s new, and follow the download with a progress bar.'],
+['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h10M4 18h7\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/></svg>','Spotify import','Paste a playlist link and save it in the app without signing in.'],
+['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 10h.01M11 10h.01M15 10h.01M8 14h8\"/></svg>','Keyboard shortcuts','Arrow keys, P for mini player, Ctrl+F search, and ? for a card with every shortcut.'],
+['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z\"/><path d=\"M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7\"/></svg>','Storage tools','See what Seven uses on disk and clear cache or junk files with one click.']];
+var st=[['58','Latest version'],['2.2.4','Current version'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
 [].forEach.call(document.querySelectorAll('img[data-l]'),function(i){i.src=document.querySelector('.emb img').src});
 document.getElementById('stats').innerHTML=st.map(function(a){return'<div class="glass card stat rv"><b>'+a[0]+'</b><span>'+a[1]+'</span></div>'}).join('');
 document.getElementById('hl').innerHTML=H.map(function(a){return'<div class="glass card rv"><span class="ico">'+a[0]+'</span><h3>'+a[1]+'</h3><p>'+a[2]+'</p></div>'}).join('');
