@@ -13,6 +13,9 @@
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
   "url": "https://music.sevenboy.my.id/",
+  "sameAs": [
+    "https://github.com/sevenoct/Seven-Music"
+  ],
   "author": {
     "@type": "Person",
     "name": "Muhamad Hasan Ramdani",
@@ -124,7 +127,7 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 <div><div class="chips"><span class="chip">Free</span><span class="chip">Windows 10 / 11</span><span class="chip">Open source · GPL-3.0</span></div>
 <h1>Seven Music<br>for Windows</h1>
 <p class="lead">A free, ad-free music player with a black liquid-glass look. Download the latest build below, then scroll down to see what changed in every version.</p>
-<div class="btns"><a class="btn pri" href="#download">Download for Windows</a><a class="btn gh" href="#timeline">What’s new</a></div></div></section>
+<div class="btns"><a class="btn pri" href="#download">Download for Windows</a><a class="btn gh" href="#timeline">What’s new</a><a class="btn gh" href="https://github.com/sevenoct/Seven-Music" rel="noopener">View on GitHub</a></div></div></section>
 
 <section id="download"><p class="k">Get Seven Music</p><h2>Download</h2>
 <div class="glass dl rv"><div class="dl-top"><span class="sm-logo"><img data-l alt="Seven Music logo"></span>
@@ -147,7 +150,7 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 <div class="glass card rv"><p>Seven Music is built by Muhamad Hasan Ramdani on top of BitChord PC, with the look and motion inspired by Mochy Music. Both are GPL-3.0, so Seven Music is open source under GPL-3.0 as well.</p>
 <div class="tags"><span>Rust</span><span>egui / eframe</span><span>rodio &amp; Symphonia</span><span>wgpu</span><span>tao &amp; wry</span><span>GitHub Actions builds</span></div></div></section>
 </main>
-<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 30 Nov 2026 · Version 58</p></footer>
+<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener">Source code</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 30 Nov 2026 · Version 58</p></footer>
 <script>
 var S=[{id:'latest',t:'Local playlists, onboarding & polish',r:'Version 58',g:'feat',L:1,i:[
 ['v58','<b>Import from Spotify without signing in</b>: paste a playlist link and choose “Save in app”. The playlist lives in Library → Playlists, is pinned to the rail automatically, and can be imported to YouTube Music later.'],
@@ -227,7 +230,7 @@ var H=[['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5
 ['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h10M4 18h7\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/></svg>','Spotify import','Paste a playlist link and save it in the app without signing in.'],
 ['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 10h.01M11 10h.01M15 10h.01M8 14h8\"/></svg>','Keyboard shortcuts','Arrow keys, P for mini player, Ctrl+F search, and ? for a card with every shortcut.'],
 ['<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z\"/><path d=\"M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7\"/></svg>','Storage tools','See what Seven uses on disk and clear cache or junk files with one click.']];
-var st=[['2.2.7/58','Latest version'],['2.2.0','Current version'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
+var st=[['58','Latest version'],['2.2.4','Current version'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
 [].forEach.call(document.querySelectorAll('img[data-l]'),function(i){i.src=document.querySelector('.emb img').src});
 document.getElementById('stats').innerHTML=st.map(function(a){return'<div class="glass card stat rv"><b>'+a[0]+'</b><span>'+a[1]+'</span></div>'}).join('');
 document.getElementById('hl').innerHTML=H.map(function(a){return'<div class="glass card rv"><span class="ico">'+a[0]+'</span><h3>'+a[1]+'</h3><p>'+a[2]+'</p></div>'}).join('');
