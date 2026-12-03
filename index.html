@@ -142,6 +142,13 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 .mon .win .hc-dots{position:absolute;right:12px;top:50%;transform:translateY(-50%);margin:0;gap:5px}
 .mon .win .hc-dots button{width:7px;height:7px}.mon .win .hc-dots button.on{width:18px}
 @media (max-width:560px){.mon .win{padding:4px 4px 0;border-radius:10px}.mon .win-bar{height:17px}.mon .win-bar span{font-size:.54rem}}
+.pv-sub{font-size:1.7rem;line-height:1.2;color:#fff;margin:64px 0 10px}
+.pv-phones{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.pv-phones .pv-card{display:flex;flex-direction:column;align-items:center;padding:22px 18px 14px}.pv-phones .pv-cap{width:100%}
+.phone{position:relative;width:100%;max-width:290px;margin:0 auto;padding:9px;border-radius:46px;background:linear-gradient(160deg,#2b2b32,#0a0a0c 65%);box-shadow:0 0 0 1px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 1px rgba(0,0,0,.7),0 30px 50px -26px rgba(0,0,0,.95)}
+.phone::before,.phone::after{content:"";position:absolute;width:3px;border-radius:2px;background:linear-gradient(180deg,#34343b,#16161a);box-shadow:0 0 0 .5px rgba(255,255,255,.14)}.phone::before{left:-3px;top:17%;height:9%;box-shadow:0 0 0 .5px rgba(255,255,255,.14),0 56px 0 0 #1f1f24}.phone::after{right:-3px;top:24%;height:13%}
+.phone-s{position:relative;aspect-ratio:9/20;border-radius:37px;overflow:hidden;background:#000;box-shadow:0 0 0 1px #000}.phone-s img,.lb .phone-s img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;display:block}
+.phone-s::before{content:"";position:absolute;z-index:2;top:1.7%;left:50%;width:27%;height:3.4%;transform:translateX(-50%);border-radius:999px;background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}.phone-s::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.07),transparent 30%)}
+.lb .phone{width:min(100%,380px,calc((100vh - 230px)*.45))}.lb #lbc .phone+.pv-cap{text-align:center}.lb #lbc .phone+.pv-cap h3{justify-content:center}
 .pv-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px}.pv-head h2{margin:0}
 .pv-tg{display:inline-flex;align-items:center;gap:8px;padding:.55rem 1.1rem;border:0;border-radius:999px;cursor:pointer;font:700 .8125rem/1 Manrope,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);transition:transform .35s cubic-bezier(.34,1.56,.64,1),background .25s}
 .pv-tg:hover{background:rgba(255,255,255,.14);transform:translateY(-1px)}.pv-tg:active{transform:scale(.96)}
@@ -191,7 +198,10 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 
 <section id="preview"><p class="k">See it in action</p><div class="pv-head"><h2>Preview</h2><button type="button" class="pv-tg" id="pvtg" aria-pressed="false"><svg class="i1" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg><svg class="i2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg><span>Monitor Preview</span></button></div>
 <p class="lead">Real screenshots from the app, so you know exactly what you are downloading. Tap any picture to enlarge it.</p>
-<div id="pvx"></div><div class="pv-grid" id="pvg"></div></section>
+<div id="pvx"></div><div class="pv-grid" id="pvg"></div>
+<h3 class="pv-sub" id="pv-android">Seven Music on Android</h3>
+<p class="lead">The same look on your phone. Tap any screen to enlarge it.</p>
+<div class="pv-grid pv-phones" id="pva"></div></section>
 <script>(function(){var b=document.getElementById('pvtg');if(!b)return;var t=b.querySelector('span'),h=document.documentElement;b.addEventListener('click',function(){var on=h.classList.toggle('mon');b.setAttribute('aria-pressed',on?'true':'false');t.textContent=on?'Windowed Preview':'Monitor Preview'})})();</script>
 
 <section id="download"><p class="k">Get Seven Music</p><h2>Download</h2>
@@ -335,13 +345,21 @@ function pvA(p){return' on" data-n="'+p.n+'" tabindex="0" role="button" aria-lab
 var pvF=PV.filter(function(p){return p.feat})[0];
 document.getElementById('pvx').innerHTML='<div class="glass pv-feat rv'+pvA(pvF)+'>'+pvW(pvF)+pvC(pvF)+'</div>';
 document.getElementById('pvg').innerHTML=PV.filter(function(p){return!p.feat}).map(function(p){return'<article class="glass pv-card rv'+pvA(p)+'>'+pvW(p)+pvC(p)+'</article>'}).join('');
+var AV=[
+{f:'media/android-home.webp',t:'Home',d:'The auto-sliding carousel, song mixes and a floating mini player above the bottom bar.',m:1},
+{f:'media/android-library.webp',t:'Library',d:'Playlists, favourites, albums, downloads and transfer, all one tap away in a pill menu.',m:1},
+{f:'media/android-playlist.webp',t:'Playlist page',d:'A cover mosaic, a soft colour wash, and shuffle, play and search right under the title.',m:1}];
+AV.forEach(function(p,i){p.n=i+1});
+function pvP(p,full){return'<div class="phone"><div class="phone-s"><img src="'+p.f+'" alt="Seven Music on Android: '+p.t+'" width="720" height="1600"'+(full?'':' loading="lazy"')+'></div></div>'}
+document.getElementById('pva').innerHTML=AV.map(function(p){return'<article class="glass pv-card rv on" data-s="a" data-n="'+p.n+'" tabindex="0" role="button" aria-label="Enlarge: '+p.t+' (Android)">'+pvP(p)+pvC(p)+'</article>'}).join('');
+var LB=PV;
 var lb=document.getElementById('lb'),lbc=document.getElementById('lbc');
 var lastEl=null;
 function lbShut(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');lbc.innerHTML='';if(lastEl)lastEl.focus()}
 var lbI=0;
-function lbShow(){var p=PV[lbI];lbc.innerHTML=pvW(p,1)+pvC(p)}
-function lbGo(d){lbI=(lbI+d+PV.length)%PV.length;lbShow()}
-function lbOpen(c){lbI=(+c.dataset.n||1)-1;lastEl=c;lbShow();lb.classList.add('open');lb.querySelector('.lb-x').focus()}
+function lbShow(){var p=LB[lbI];lbc.innerHTML=(p.m?pvP(p,1):pvW(p,1))+pvC(p)}
+function lbGo(d){lbI=(lbI+d+LB.length)%LB.length;lbShow()}
+function lbOpen(c){LB=c.dataset.s==='a'?AV:PV;lbI=(+c.dataset.n||1)-1;lastEl=c;lbShow();lb.classList.add('open');lb.querySelector('.lb-x').focus()}
 document.getElementById('preview').addEventListener('click',function(e){var c=e.target.closest('.pv-card.on,.pv-feat.on');if(c)lbOpen(c)});
 document.getElementById('preview').addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var c=e.target.closest('.pv-card.on,.pv-feat.on');if(c){e.preventDefault();lbOpen(c)}});
 lb.addEventListener('click',function(e){var n=e.target.closest('.lb-nav');if(n){lbGo(+n.dataset.d);return}if(e.target===lb||e.target.closest('.lb-x'))lbShut()});
