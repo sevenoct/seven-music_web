@@ -199,16 +199,16 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 <section id="preview"><p class="k">See it in action</p><div class="pv-head"><h2>Preview</h2><button type="button" class="pv-tg" id="pvtg" aria-pressed="false"><svg class="i1" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg><svg class="i2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg><span>Monitor Preview</span></button></div>
 <p class="lead">Real screenshots from the app, so you know exactly what you are downloading. Tap any picture to enlarge it.</p>
 <div id="pvx"></div><div class="pv-grid" id="pvg"></div>
-<h3 class="pv-sub" id="pv-android">Seven Music on Android</h3>
-<p class="lead">The same look on your phone. Tap any screen to enlarge it.</p>
+<h3 class="pv-sub" id="pv-android">Seven Music on Android <span class="chip">Beta</span></h3>
+<p class="lead">The same look on your phone. The Android version is still in beta and has many bugs, so expect rough edges. Tap any screen to enlarge it.</p>
 <div class="pv-grid pv-phones" id="pva"></div></section>
 <script>(function(){var b=document.getElementById('pvtg');if(!b)return;var t=b.querySelector('span'),h=document.documentElement;b.addEventListener('click',function(){var on=h.classList.toggle('mon');b.setAttribute('aria-pressed',on?'true':'false');t.textContent=on?'Windowed Preview':'Monitor Preview'})})();</script>
 
 <section id="download"><p class="k">Get Seven Music</p><h2>Download</h2>
 <div class="glass dl rv"><div class="dl-top"><span class="sm-logo"><img data-l alt="Seven Music logo"></span>
-<div><span class="chip">Free · Windows 10 / 11 · Android · Version 58</span><h3>Music for Windows and Android, without the noise.</h3>
-<p>The latest build of Seven Music, same version on both platforms. Windows comes as a ZIP with no installer, Android as an APK. No account needed to start listening.</p>
-<div class="dl-act" style="align-items:flex-start"><div class="dl-opt"><a class="btn pri dlb" href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener"><img data-l alt="" width="38" height="38"><span>Download for Windows<small>Seven Music.zip</small></span></a><span class="meta">ZIP · 64-bit · extract and run Seven.exe</span></div><div class="dl-opt"><a class="btn pri dlb" href="https://sevenboy.my.id/downloads/Seven-Music-Android.zip" rel="noopener"><img data-l alt="" width="38" height="38"><span>Download for Android<small>Seven Music.apk</small></span></a><span class="meta">APK · 40 MB · install and open</span></div></div></div></div>
+<div><span class="chip">Free · Windows 10 / 11 · Android · Version 2.3.0</span><h3>Music for Windows and Android, without the noise.</h3>
+<p>The latest build of Seven Music, same version on both platforms. Windows comes as a ZIP with no installer, Android as an APK (beta, still has many bugs). No account needed to start listening.</p>
+<div class="dl-act" style="align-items:flex-start"><div class="dl-opt"><a class="btn pri dlb" href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener"><img data-l alt="" width="38" height="38"><span>Download for Windows<small>Seven Music.zip</small></span></a><span class="meta">ZIP · 64-bit · extract and run Seven.exe</span></div><div class="dl-opt"><a class="btn pri dlb" href="https://sevenboy.my.id/downloads/Seven-Music-Android.zip" rel="noopener"><img data-l alt="" width="38" height="38"><span>Download for Android<small>Seven Music.apk</small></span></a><span class="meta">APK · 40 MB · Beta, still has many bugs</span></div></div></div></div>
 <p class="k" style="margin:30px 0 0">Windows</p><div class="steps"><div><i>1</i><b>Download</b><p>Press the button to get Seven-Music-Windows.zip.</p></div><div><i>2</i><b>Extract</b><p>Unzip it anywhere and keep Seven.exe next to WebView2Loader.dll.</p></div><div><i>3</i><b>Run</b><p>Open Seven.exe and start listening. Sign-in uses the WebView2 loader in the same folder.</p></div></div><p class="k" style="margin:30px 0 0">Android</p><div class="steps"><div><i>1</i><b>Download</b><p>Press the Android button to get Seven-Music-Android.apk (about 40 MB).</p></div><div><i>2</i><b>Allow install</b><p>When Android asks, allow installing apps from your browser or file manager just this once.</p></div><div><i>3</i><b>Install &amp; open</b><p>Open the downloaded APK, tap Install, then open Seven Music and start listening.</p></div></div></div></section>
 
 <section><div class="grid" id="stats"></div></section>
@@ -225,10 +225,26 @@ footer{text-align:center;padding:50px 20px 40px;font-size:.875rem;color:var(--in
 <div class="glass card rv"><p>Seven Music is built by Muhamad Hasan Ramdani on top of BitChord PC, with the look and motion inspired by Mochy Music. Both are GPL-3.0, so Seven Music is open source under GPL-3.0 as well.</p>
 <div class="tags"><span>Rust</span><span>egui / eframe</span><span>rodio &amp; Symphonia</span><span>wgpu</span><span>tao &amp; wry</span><span>GitHub Actions builds</span></div></div></section>
 </main>
-<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download for Windows</a><a href="https://sevenboy.my.id/downloads/Seven-Music-Android.zip" rel="noopener">Download for Android</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener">Source code</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 3 Dec 2026 · Version 58</p></footer>
+<footer><a href="https://sevenboy.my.id/downloads/Seven-Music-Windows.zip" rel="noopener">Download for Windows</a><a href="https://sevenboy.my.id/downloads/Seven-Music-Android.zip" rel="noopener">Download for Android</a><a href="https://sevenboy.my.id/">sevenboy.my.id</a><a href="https://github.com/sevenoct/Seven-Music" rel="noopener">Source code</a><a href="https://github.com/sevenoct">GitHub</a><p style="margin-top:14px">Last updated 11 Dec 2026 · Version 2.3.0</p></footer>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Preview"><button class="lb-x" type="button" aria-label="Close preview"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="lb-nav prev" type="button" data-d="-1" aria-label="Previous preview"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="lb-nav next" type="button" data-d="1" aria-label="Next preview"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><div id="lbc"></div></div>
 <script>
-var S=[{t:'Clock mode redesign & smoother pages',r:'Version 58 · part 2',g:'feat',L:1,i:[
+var S=[{t:'Dynamic island & one outline for every surface',r:'Version 2.3.0 · part 2',g:'ui',L:1,i:[
+['v2.3.0','<b>Open on hover</b> is a new setting under Dynamic island (on by default). Turn it off and the island opens when you click it; a click on the open card brings Seven up.'],
+['v2.3.0','The island no longer flashes at startup and only appears after a song has actually played. Paused from the island, it stays for 30 seconds; paused from the app or media keys, it hides until the music plays again.'],
+['v2.3.0','The island also appears when you <b>Alt-Tab</b> to another app, not only when Seven is minimized or in the tray, and that includes the mini player.'],
+['v2.3.0','Right-click the island, or use the three dots, for the <b>same song menu as in the app</b>, with “Hide dynamic island” at the top and an <b>Output</b> list that matches the full player.'],
+['v2.3.0','Click the speaker in the open island to mute; click again to return to your volume. New setting to choose whether the island shows <b>lyrics</b>.'],
+['v2.3.0','Dynamic island has its <b>own group in Settings</b> with the on/off switch beside its name, plus its own outline (Default, Specular 26, Specular 27, No outline) and “Follow the general outline”.'],
+['v2.3.0','<b>One outline setting for every glass surface</b>: Settings → Appearance → Outline now covers the tab rail, player bar, notifications, menus and the island. New installs start on Default.'],
+['v2.3.0','Specular 26 and 27 outlines are <b>thinner and smoother</b> everywhere, the Settings card and its four boxes follow them, and the digits in Clock mode turn into <b>see-through glass</b>.'],
+['v2.3.0','Smoother and steadier: the island no longer slows down after a few minutes, redraws only the small area it covers, and missing letters in titles, lyrics and the menu are fixed.']]},
+{t:'Weekly recap, language & compact setup',r:'Version 2.3.0 · part 1',g:'feat',i:[
+['v2.3.0','<b>Weekly recap</b>: a button on the card at the top of Settings and a card on Home once a new week begins, with time listened, plays, artists, top songs, top artist and a bar for each day. <b>Save image</b> to share it. It counts listening from this version on.'],
+['v2.3.0','<b>Language</b>: choose English or Indonesia in Settings → Appearance, or on the first setup screen. It starts from your computer’s language and covers navigation, menus, buttons and setting names.'],
+['v2.3.0','<b>Compact setup</b>: a small centred card with the Seven logo, step dots and full-width buttons. It grows only while importing from Spotify.'],
+['v2.3.0','New installs see a <b>“Choose your outline style”</b> step with a sample of each style; the choice applies at once and can be changed later.'],
+['v2.3.0','The seek bar in Clock mode is <b>thin until the pointer is on it</b>.']]},
+{t:'Clock mode redesign & smoother pages',r:'Version 58 · part 2',g:'feat',i:[
 ['v58','<b>Clock mode redesigned</b>: a big thin clock with the day, date and battery on the left, then the song with a seek bar and what plays next. Lyrics sit on the right. Press <b>C</b> in the player to open it.'],
 ['v58','Clock mode stays calm: close, previous, play/pause, next and lyrics buttons appear when you move the mouse and fade away after a few seconds.'],
 ['v58','Press <b>L</b> or the lyrics button in Clock mode to hide the lyrics; the clock glides to the centre, and back again when you turn them on. Songs without lyrics use the centred layout automatically.'],
@@ -304,7 +320,7 @@ var S=[{t:'Clock mode redesign & smoother pages',r:'Version 58 · part 2',g:'fea
 ['v4–5','OLED black bars, no long shadows; context menus unified with the rail and player.'],
 ['v3','Attempts to fix Spotify playlist transfer token errors.']]}];
 var H=[['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3z"/></svg>','Liquid glass UI','Dark glass tab rail and player bar, OLED black, Mochy-inspired motion and Inter font.'],
-['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>','Minimal player','A clean Now Playing with gradient background, flat sliders, and an optional classic layout.'],
+['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>','Maximize player (Fullscreen)','A clean Now Playing with gradient background, flat sliders, and an optional classic layout.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>','Gesture control','Two-finger swipes for back, forward and song changes, with a small glass indicator.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>','Smart Home','Auto-sliding carousel, greeting, Jump back in, and listening stats.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 3.2-2M15 9.2a10 10 0 0 1 4 3.7M12 20h.01"/></svg>','Offline aware','Switches to downloads when the connection drops and tells you when it returns.'],
@@ -318,8 +334,11 @@ var H=[['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 8v3l2 1M8 21h8"/></svg>','Clock mode','A calm OLED-black clock with the date, battery, current song and lyrics. Press C in the player.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l-1 6 3 3v2H7v-2l3-3z"/><path d="M12 15v6"/></svg>','Pinned rail','Pin playlists, albums, artists and songs, then drag them into any order.'],
 ['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>','Plain-language messages','Short, friendly notices instead of technical errors, web addresses or codes.'],
-['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg>','First-run welcome','A short welcome, terms and optional music import the first time you open Seven.']];
-var st=[['2.2.9','Latest version'],['58','Rounds of updates'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
+['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg>','First-run welcome','A short welcome, terms and optional music import the first time you open Seven.'],
+['<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="6" rx="3"/><path d="M8 16h8M10 19h4"/></svg>','Dynamic island','A floating card with controls, lyrics and Up next that appears when Seven is out of sight.'],
+['<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>','Weekly recap','Your week in music: time listened, top songs, top artist and a bar for every day.'],
+['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>','Two languages','Switch between English and Indonesia in Settings → Appearance.']];
+var st=[['2.3.0','Latest version'],['2','Languages: English & Indonesia'],['10','Library chips incl. Local'],['GPL-3.0','Open source']];
 [].forEach.call(document.querySelectorAll('img[data-l]'),function(i){i.src=document.querySelector('.emb img').src});
 document.getElementById('stats').innerHTML=st.map(function(a){return'<div class="glass card stat rv"><b>'+a[0]+'</b><span>'+a[1]+'</span></div>'}).join('');
 document.getElementById('hl').innerHTML=H.map(function(a){return'<div class="glass card rv"><span class="ico">'+a[0]+'</span><h3>'+a[1]+'</h3><p>'+a[2]+'</p></div>'}).join('');
@@ -331,13 +350,22 @@ function apply(){var q=document.getElementById('q').value.toLowerCase().trim(),n
 document.getElementById('q').addEventListener('input',apply);
 document.getElementById('fl').addEventListener('click',function(e){var b=e.target.closest('.f');if(!b)return;cur=b.dataset.g;[].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b)});apply()});
 var PV=[
-{f:'media/home.webp',t:'Home',d:'A greeting, the auto-sliding carousel and Jump back in cards.',feat:1},
-{f:'media/player.webp',t:'Minimal player',d:'Cover, live lyrics, quality badge and output picker on a soft gradient.'},
-{f:'media/clock-mode.webp',t:'Clock mode',d:'A calm OLED-black clock with the date, battery, current song and lyrics.',k:'Press C'},
-{f:'media/lyrics-upnext.webp',t:'Lyrics + Up next',d:'Both drawers open together, side by side.',k:'L · Q'},
-{f:'media/playlist.webp',t:'Playlist page',d:'A cover mosaic, a colour wash that follows the artwork and your pinned playlists on the rail.'},
-{f:'media/transfer.webp',t:'Import from Spotify',d:'Paste a playlist link, then save it in the app or as a new YouTube Music playlist.'},
-{f:'media/mini-player.webp',t:'Mini player',d:'A small floating card with cover, progress and controls.',k:'Press P'}];
+{f:'media/home.webp?v=230',t:'Home',d:'A greeting, the auto-sliding carousel and Jump back in cards.',feat:1},
+{f:'media/player.webp',t:'Maximize player (Fullscreen)',d:'Cover, live lyrics, quality badge and output picker on a soft gradient.'},
+{f:'media/island-open.webp',t:'Dynamic island',d:'Controls, lyrics and Up next in a floating card, tinted by the cover.'},
+{f:'media/island-lyrics.webp',t:'Island with lyrics',d:'The current line sits right under the title while you work in another app.'},
+{f:'media/island-pill.webp',t:'Island pill',d:'A small pill that keeps the song in view without getting in the way.'},
+{f:'media/island-black-open.webp',t:'Dynamic island, black',d:'The same card in plain black when the cover colour is turned off.'},
+{f:'media/island-black-lyrics.webp',t:'Black island with lyrics',d:'Current lyric line under the title, on a pure black card.'},
+{f:'media/island-black-pill.webp',t:'Black island pill',d:'The small pill in black, showing the line that is playing.'},
+{f:'media/clock-mode.webp?v=230',t:'Clock mode',d:'A calm OLED-black clock with the date, battery, current song and lyrics.',k:'Press C'},
+{f:'media/clock-awake.webp',t:'Clock mode, awake',d:'Move the mouse and the controls appear, then fade away again.'},
+{f:'media/lyrics-upnext.webp?v=230',t:'Lyrics + Up next',d:'Both drawers open together, side by side.',k:'L · Q'},
+{f:'media/outline-style.webp',t:'Outline style',d:'Pick Default, Specular 26, Specular 27 or No outline during setup, and change it any time.'},
+{f:'media/playlist.webp?v=230',t:'Playlist page',d:'A cover mosaic, a colour wash that follows the artwork and your pinned playlists on the rail.'},
+{f:'media/transfer.webp?v=230',t:'Import from Spotify',d:'Paste a playlist link, then save it in the app or as a new YouTube Music playlist.'},
+{f:'media/mini-player.webp',t:'Mini player',d:'A small floating card with cover, progress and controls.',k:'Press P'},
+{f:'media/weekly-recap.webp',t:'Weekly recap',d:'Time listened, plays, artists, top songs and a bar for each day. Save it as an image.'}];
 PV.forEach(function(p,i){p.n=i+1});
 function pvW(p,full){return'<div class="win"><div class="win-bar"><i></i><i></i><i></i></div><div class="pv-m"><img src="'+p.f+'" alt="Seven Music: '+p.t+'" width="1365" height="768"'+(full?'':' loading="lazy"')+'></div></div>'}
 function pvC(p){return'<div class="pv-cap"><h3>'+p.t+(p.k?' <span class="chip">'+p.k+'</span>':'')+'</h3><p>'+p.d+'</p></div>'}
